@@ -9,9 +9,6 @@
 # i was testing the wrong numbers, but what i do know is that this
 # version works.
 
-from math import sqrt
-from math import ceil
-
 def main():
     input_file = open('../INPUTp3.txt', 'r')
 
